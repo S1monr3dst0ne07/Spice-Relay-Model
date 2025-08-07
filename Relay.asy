@@ -1,0 +1,27 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -16 -32 -32 -32
+LINE Normal 48 -16 32 -16
+LINE Normal 48 -48 32 -48
+LINE Normal 16 8 0 24
+LINE Normal 25 16 48 16
+LINE Normal 8 -40 8 8 1
+LINE Normal 32 -48 -16 -32
+RECTANGLE Normal 48 -80 -32 32
+RECTANGLE Normal 25 24 -8 8
+CIRCLE Normal -8 -24 -24 -40
+CIRCLE Normal 40 -8 24 -24
+CIRCLE Normal 40 -40 24 -56
+WINDOW 0 7 -53 Bottom 2
+PIN 48 16 NONE 8
+PINATTR PinName Drv
+PINATTR SpiceOrder 1
+PIN 48 -16 NONE 8
+PINATTR PinName Idn
+PINATTR SpiceOrder 3
+PIN 48 -48 NONE 8
+PINATTR PinName Inv
+PINATTR SpiceOrder 2
+PIN -32 -32 NONE 8
+PINATTR PinName Ref
+PINATTR SpiceOrder 4
